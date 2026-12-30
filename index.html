@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#102c3a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="description" content="Lal Ice Kashmore — Ice Factory Sales & Monthly Accounts">
 <title>Lal Ice Kashmore | Accounts V2</title>
 <style>
@@ -188,6 +191,7 @@ function renderReports(){if(!$('reportContent'))return;const mode=$('reportPerio
 function downloadBackup(){const blob=new Blob([JSON.stringify({version:2,exportedAt:new Date().toISOString(),...cleanData(business)},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='lal-ice-kashmore-v2-backup-'+today()+'.json';a.click();URL.revokeObjectURL(a.href)}
 function exportCSV(){const rows=[['Date','Customer','Type','Quantity','Rate','Total','Received','Due'],...business.sales.map(s=>[s.date,s.customer,s.type,s.qty,s.rate,saleTotal(s),s.received,saleTotal(s)-saleReceived(s)])];const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='lal-ice-kashmore-sales-'+today()+'.csv';a.click();URL.revokeObjectURL(a.href)}
 async function restoreBackup(){if(userRole!=='admin')return alert('Admin only.');const file=$('restoreFile').files[0];if(!file)return alert('Choose a JSON backup file first.');if(!confirm('This will REPLACE all current V2 records. Continue?'))return;try{const d=JSON.parse(await file.text());if(!d||!Array.isArray(d.sales)||!Array.isArray(d.payments)||!Array.isArray(d.bills)||!Array.isArray(d.dealers)||!Array.isArray(d.expenses))throw new Error('Backup file structure is not valid.');business=cleanData(d);await saveCloud();alert('Backup restored successfully.')}catch(e){alert('Restore failed: '+e.message)}}
+if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.warn('Service worker registration failed:', err))); }
 document.addEventListener('DOMContentLoaded',()=>{setDefaults();$('email').addEventListener('keydown',e=>{if(e.key==='Enter')loginUser()});$('password').addEventListener('keydown',e=>{if(e.key==='Enter')loginUser()})});
 </script>
 </body>
