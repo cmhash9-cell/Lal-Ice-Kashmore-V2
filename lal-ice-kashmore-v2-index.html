@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102c3a">
+<meta name="description" content="Lal Ice Kashmore — Ice Factory Sales & Monthly Accounts">
+<title>Lal Ice Kashmore | Accounts V2</title>
+<style>
+:root{--navy:#102c3a;--navy2:#173e4d;--teal:#0f8b82;--teal2:#dff5f1;--bg:#f3f6f8;--card:#fff;--ink:#172b36;--muted:#71818a;--line:#e4ebef;--red:#c94c4c;--amber:#b7791f;--shadow:0 8px 28px rgba(16,44,58,.07);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+.top{background:linear-gradient(135deg,var(--navy),#1a5260);color:#fff;padding:18px 18px 25px;border-radius:0 0 26px 26px}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:18px;font-weight:800;letter-spacing:.1px}.sub{font-size:11px;color:#b9d3da;margin-top:4px;letter-spacing:1.1px}.role{font-size:11px;border:1px solid #6b929b;border-radius:30px;padding:6px 10px;color:#e2f5f4}
+.wrap{max-width:980px;margin:auto;padding:0 14px 95px}.welcome{margin:18px 2px 12px}.welcome h2{font-size:20px;margin:0 0 4px}.welcome p{margin:0;color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:14px;box-shadow:var(--shadow)}.metric .k{font-size:11px;color:var(--muted);font-weight:650}.metric .v{font-size:21px;font-weight:800;margin-top:7px;letter-spacing:-.5px}.metric .hint{font-size:10px;color:var(--muted);margin-top:3px}
+.section{margin-top:18px}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px}.sectionhead h3{margin:0;font-size:15px}.panel{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:14px;box-shadow:var(--shadow)}
+.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.quick button{border:1px solid var(--line);background:#fff;border-radius:13px;padding:13px 10px;text-align:left;color:var(--ink);font-weight:700}.quick small{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:4px}
+.nav{position:fixed;z-index:5;bottom:0;left:0;right:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));overflow-x:auto}.nav button{border:0;background:none;color:var(--muted);font-size:10px;min-width:58px;padding:4px 5px;font-weight:650}.nav button b{display:block;font-size:19px;margin-bottom:2px}.nav button.active{color:var(--teal)}
+h2.page{font-size:20px;margin:20px 2px 12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:var(--muted);font-weight:700}.field input,.field select,.field textarea,.search{width:100%;border:1px solid #dce5e9;background:#fbfcfd;border-radius:11px;padding:11px 12px;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #0f8b821a}.field textarea{min-height:70px;resize:vertical}
+.btn{border:0;border-radius:11px;padding:11px 14px;font-weight:750;background:var(--teal);color:white}.btn.secondary{background:var(--teal2);color:#08665f}.btn.dark{background:var(--navy);color:#fff}.btn.danger{background:#fff0f0;color:var(--red)}.btn.small{padding:7px 10px;font-size:11px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:540px}.table th,.table td{padding:11px 9px;text-align:left;border-bottom:1px solid var(--line);font-size:12px;white-space:nowrap}.table th{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:25px 10px;font-size:13px}
+.tag{display:inline-block;border-radius:20px;padding:4px 8px;font-size:10px;font-weight:750;background:#eef3f5;color:#52656e}.tag.green{background:#e4f6ef;color:#18794e}.tag.red{background:#fff0f0;color:#b53f3f}
+.toolbar{display:flex;gap:8px;align-items:center;margin-bottom:10px}.toolbar input{flex:1;min-width:0}.muted{color:var(--muted)}.money{font-variant-numeric:tabular-nums;font-weight:750}.notice{padding:11px 13px;border-radius:12px;background:#fff8e8;color:#805b16;font-size:12px;margin:12px 0}
+.loginbg{min-height:100vh;background:linear-gradient(145deg,#102c3a,#0f8b82);display:grid;place-items:center;padding:20px}.loginbox{width:min(420px,100%);background:#fff;border-radius:22px;padding:23px;box-shadow:0 20px 70px #071a2280}.loginlogo{font-size:25px;font-weight:850;color:var(--navy)}.loginbox h2{margin:8px 0 4px}.loginbox p{font-size:13px;color:var(--muted);margin:0 0 18px}.loginbox .field{margin:12px 0}.error{color:var(--red);font-size:12px;margin-top:10px;white-space:pre-wrap}.success{color:#18794e;font-size:12px;margin-top:10px}
+#app{display:none}.logout{border:1px solid #6b929b;background:transparent;color:white;border-radius:20px;padding:6px 10px;font-size:11px}
+@media(min-width:700px){.wrap{padding-left:22px;padding-right:22px}.cards{grid-template-columns:repeat(4,1fr)}.quick{grid-template-columns:repeat(4,1fr)}.formgrid{grid-template-columns:repeat(3,1fr)}.field.full{grid-column:1/-1}.top{padding-left:max(22px,calc((100vw - 936px)/2));padding-right:max(22px,calc((100vw - 936px)/2))}}
+</style>
+</head>
+<body>
+<div id="login" class="loginbg">
+  <div class="loginbox">
+    <div class="loginlogo">🧊 Lal Ice Kashmore</div>
+    <p>Sales & Monthly Accounts · Version 2</p>
+    <h2>Welcome back</h2>
+    <div class="field"><label>Email address</label><input id="email" type="email" autocomplete="username" placeholder="Enter your email"></div>
+    <div class="field"><label>Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter password"></div>
+    <button class="btn" style="width:100%;margin-top:8px" id="loginBtn" onclick="loginUser()">Sign in</button>
+    <div id="loginError" class="error"></div>
+  </div>
+</div>
+<div id="app">
+<header class="top">
+  <div class="topline"><div><div class="brand">🧊 Lal Ice Kashmore</div><div class="sub">ICE FACTORY · ACCOUNTS V2</div></div><div style="display:flex;align-items:center;gap:7px"><span id="roleBadge" class="role"></span><button class="logout" onclick="logoutUser()">Logout</button></div></div>
+</header>
+<main class="wrap">
+  <section id="dashboardView">
+    <div class="welcome"><h2>Business overview</h2><p id="todayText"></p></div>
+    <div class="cards">
+      <div class="metric"><div class="k">TOTAL SALES</div><div class="v" id="mSales">Rs. 0</div><div class="hint">All recorded sales</div></div>
+      <div class="metric"><div class="k">RECEIVED</div><div class="v" id="mReceived">Rs. 0</div><div class="hint">Sales payments received</div></div>
+      <div class="metric"><div class="k">OUTSTANDING</div><div class="v" id="mBalance">Rs. 0</div><div class="hint">Remaining customer balance</div></div>
+      <div class="metric"><div class="k">EXPENSES</div><div class="v" id="mExpenses">Rs. 0</div><div class="hint">Electricity + other expenses</div></div>
+    </div>
+    <div class="section"><div class="sectionhead"><h3>Quick actions</h3></div><div class="quick">
+      <button onclick="showView('sales')">＋ New sale<small>Record ice sale</small></button>
+      <button onclick="showView('payments')">↗ Add payment<small>Receive customer payment</small></button>
+      <button onclick="showView('expenses')">− Add expense<small>Record business cost</small></button>
+      <button onclick="showView('reports')">▤ View reports<small>Monthly & yearly totals</small></button>
+    </div></div>
+    <div class="section"><div class="sectionhead"><h3>Recent sales</h3><button class="btn secondary small" onclick="showView('sales')">View all</button></div><div class="panel" id="recentSales"></div></div>
+  </section>
+  <section id="salesView" class="hidden"><h2 class="page">Sales</h2>
+    <div class="panel">
+      <form id="saleForm" onsubmit="addSale(event)"><div class="formgrid">
+        <div class="field"><label>Date</label><input name="date" type="date" required></div>
+        <div class="field"><label>Customer / Dealer</label><input name="customer" list="dealerOptions" required placeholder="Customer name"></div>
+        <div class="field"><label>Ice type</label><select name="type"><option>Ice Can</option><option>Ice Block</option></select></div>
+        <div class="field"><label>Quantity</label><input name="qty" type="number" min="0.01" step="any" required placeholder="0"></div>
+        <div class="field"><label>Rate (Rs.)</label><input name="rate" type="number" min="0" step="any" required placeholder="0"></div>
+        <div class="field"><label>Received now (Rs.)</label><input name="received" type="number" min="0" step="any" value="0"></div>
+        <div class="field full"><label>Notes</label><input name="notes" placeholder="Optional notes"></div>
+      </div><div class="actions"><button class="btn" type="submit">Save sale</button><button class="btn secondary" type="reset">Clear</button></div></form>
+    </div><div class="section"><div class="toolbar"><input class="search" id="salesSearch" placeholder="Search sales..." oninput="renderSales()"></div><div class="panel tablewrap" id="salesTable"></div></div>
+  </section>
+  <section id="paymentsView" class="hidden"><h2 class="page">Payments</h2><div class="panel">
+    <form id="paymentForm" onsubmit="addPayment(event)"><div class="formgrid">
+      <div class="field"><label>Date</label><input name="date" type="date" required></div>
+      <div class="field"><label>Customer / Dealer</label><input name="customer" list="dealerOptions" required></div>
+      <div class="field"><label>Amount (Rs.)</label><input name="amount" type="number" min="0.01" step="any" required placeholder="0"></div>
+      <div class="field full"><label>Details</label><input name="details" placeholder="Payment details"></div>
+    </div><div class="actions"><button class="btn" type="submit">Save payment</button></div></form>
+  </div><div class="section"><div class="panel tablewrap" id="paymentsTable"></div></div></section>
+  <section id="billsView" class="hidden"><h2 class="page">Electricity bills</h2><div class="panel">
+    <form id="billForm" onsubmit="addBill(event)"><div class="formgrid">
+      <div class="field"><label>Bill date</label><input name="date" type="date" required></div>
+      <div class="field"><label>Month</label><input name="month" type="month" required></div>
+      <div class="field"><label>Amount (Rs.)</label><input name="amount" type="number" min="0" step="any" required></div>
+      <div class="field full"><label>Reference / Notes</label><input name="reference" placeholder="Bill reference"></div>
+    </div><div class="actions"><button class="btn" type="submit">Save bill</button></div></form>
+  </div><div class="section"><div class="panel tablewrap" id="billsTable"></div></div></section>
+  <section id="expensesView" class="hidden"><h2 class="page">Other expenses</h2><div class="panel">
+    <form id="expenseForm" onsubmit="addExpense(event)"><div class="formgrid">
+      <div class="field"><label>Date</label><input name="date" type="date" required></div>
+      <div class="field"><label>Category</label><select name="category"><option>Salary</option><option>Repair/Maintenance</option><option>Fuel/Transport</option><option>Packing material</option><option>Food/Tea</option><option>Other</option></select></div>
+      <div class="field"><label>Amount (Rs.)</label><input name="amount" type="number" min="0.01" step="any" required></div>
+      <div class="field"><label>Payment method</label><select name="method"><option>Cash</option><option>Bank</option><option>Other</option></select></div>
+      <div class="field full"><label>Note</label><input name="note" placeholder="Optional details"></div>
+    </div><div class="actions"><button class="btn" type="submit">Save expense</button></div></form>
+  </div><div class="section"><div class="panel tablewrap" id="expensesTable"></div></div></section>
+  <section id="dealersView" class="hidden"><h2 class="page">Dealers</h2><div id="dealerAdmin" class="panel"><form id="dealerForm" onsubmit="addDealer(event)"><div class="formgrid"><div class="field"><label>Dealer name</label><input name="name" required placeholder="Dealer name"></div><div class="field"><label>Phone (optional)</label><input name="phone" placeholder="Phone number"></div></div><div class="actions"><button class="btn" type="submit">Add dealer</button></div></form></div><div class="section"><div class="panel tablewrap" id="dealersTable"></div></div></section>
+  <section id="reportsView" class="hidden"><h2 class="page">Reports</h2><div class="panel"><div class="formgrid"><div class="field"><label>Report period</label><select id="reportPeriod" onchange="renderReports()"><option value="month">This month</option><option value="year">This year</option><option value="all">All time</option></select></div></div><div id="reportContent" style="margin-top:13px"></div></div></section>
+  <section id="backupView" class="hidden"><h2 class="page">Backup & data</h2><div class="panel"><p class="muted" style="font-size:13px">Download a copy of your business records or restore a previously exported JSON backup.</p><div class="actions"><button class="btn" onclick="downloadBackup()">Download JSON backup</button><button class="btn secondary" onclick="exportCSV()">Export sales CSV</button></div><div id="restoreArea" class="section"><label class="muted" style="font-size:12px;font-weight:700">Restore JSON backup (Admin only)</label><input id="restoreFile" type="file" accept=".json,application/json" style="display:block;margin-top:8px"><div class="actions"><button class="btn danger" onclick="restoreBackup()">Restore backup</button></div></div><div class="notice">Keep backup files in a safe place. Restoring replaces the current V2 business data.</div></div></section>
+</main>
+<nav class="nav" id="nav">
+<button class="active" data-view="dashboard" onclick="showView('dashboard')"><b>⌂</b>Home</button>
+<button data-view="sales" onclick="showView('sales')"><b>＋</b>Sales</button>
+<button data-view="payments" onclick="showView('payments')"><b>↗</b>Payments</button>
+<button data-view="bills" onclick="showView('bills')"><b>⚡</b>Bills</button>
+<button data-view="expenses" onclick="showView('expenses')"><b>−</b>Expenses</button>
+<button data-view="dealers" onclick="showView('dealers')"><b>♙</b>Dealers</button>
+<button data-view="reports" onclick="showView('reports')"><b>▤</b>Reports</button>
+<button data-view="backup" onclick="showView('backup')"><b>⇩</b>Backup</button>
+</nav>
+<datalist id="dealerOptions"></datalist>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyCdFU1tX4YsTM-kPg2UPUb6dy_T2sogvIU",
+  authDomain: "lal-ice-kashmore-v2.firebaseapp.com",
+  projectId: "lal-ice-kashmore-v2",
+  storageBucket: "lal-ice-kashmore-v2.firebasestorage.app",
+  messagingSenderId: "597633079427",
+  appId: "1:597633079427:web:f6c52109dad864934e63b6"
+};
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth(), db=firebase.firestore();
+const cloudDoc=db.collection('businessData').doc('main');
+let userRole=null, business={sales:[],payments:[],bills:[],dealers:[],expenses:[]}, unsubscribe=null, busy=false;
+const $=id=>document.getElementById(id);
+const today=()=>new Date().toISOString().slice(0,10);
+const money=n=>'Rs. '+Number(n||0).toLocaleString('en-PK',{maximumFractionDigits:2});
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cleanData=d=>({sales:Array.isArray(d?.sales)?d.sales:[],payments:Array.isArray(d?.payments)?d.payments:[],bills:Array.isArray(d?.bills)?d.bills:[],dealers:Array.isArray(d?.dealers)?d.dealers:[],expenses:Array.isArray(d?.expenses)?d.expenses:[]});
+function setDefaults(){document.querySelectorAll('input[type=date]').forEach(x=>{if(!x.value)x.value=today()});const m=$('billForm').elements.month;if(m&&!m.value)m.value=today().slice(0,7)}
+function setBusy(v){busy=v;const b=$('loginBtn');b.disabled=v;b.textContent=v?'Signing in…':'Sign in'}
+async function loginUser(){const email=$('email').value.trim(),password=$('password').value;$('loginError').textContent='';if(!email||!password){$('loginError').textContent='Enter your email and password.';return}setBusy(true);try{await auth.signInWithEmailAndPassword(email,password)}catch(e){$('loginError').textContent=e.message}finally{setBusy(false)}}
+async function logoutUser(){if(unsubscribe){unsubscribe();unsubscribe=null}await auth.signOut()}
+auth.onAuthStateChanged(async user=>{
+  if(unsubscribe){unsubscribe();unsubscribe=null}
+  if(!user){$('app').style.display='none';$('login').style.display='grid';return}
+  $('loginError').textContent='Checking account permissions…';
+  try{
+    const roleSnap=await db.collection('Users').doc(user.uid).get();
+    const roleData=roleSnap.exists?roleSnap.data():null;
+    const role=roleData?.role;
+    if(role!=='admin'&&role!=='viewer'){await auth.signOut();$('loginError').textContent='This account has no valid Admin or Viewer role. Check the Users document and role field.';return}
+    userRole=role;
+    $('login').style.display='none';$('app').style.display='block';$('roleBadge').textContent=role.toUpperCase();
+    $('dealerAdmin').classList.toggle('hidden',role!=='admin');
+    $('restoreArea').classList.toggle('hidden',role!=='admin');
+    document.querySelectorAll('#saleForm,#paymentForm,#billForm,#expenseForm').forEach(form=>{
+      form.closest('.panel').classList.toggle('hidden',role!=='admin');
+    });
+    unsubscribe=cloudDoc.onSnapshot(snap=>{
+      if(!snap.exists){$('loginError').textContent='Business document businessData/main is missing. Ask an Admin to create it.';return}
+      business=cleanData(snap.data());renderAll();
+    },err=>{alert('Cloud data error: '+err.message)});
+    setDefaults();$('todayText').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  }catch(e){$('login').style.display='grid';$('app').style.display='none';$('loginError').textContent='Account check failed: '+e.message;try{await auth.signOut()}catch(_){}}
+});
+async function saveCloud(){if(userRole!=='admin')throw new Error('Viewer accounts cannot make changes.');await cloudDoc.set(cleanData(business))}
+function showView(v){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));$(v+'View').classList.remove('hidden');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===v));if(v==='reports')renderReports();if(v==='sales')renderSales();window.scrollTo(0,0)}
+function sum(a,fn){return a.reduce((t,x)=>t+Number(fn(x)||0),0)}
+function saleTotal(s){return Number(s.qty||0)*Number(s.rate||0)}
+function saleReceived(s){return Number(s.received||0)}
+function customerBalance(name){const sold=sum(business.sales.filter(x=>x.customer===name),saleTotal),initial=sum(business.sales.filter(x=>x.customer===name),saleReceived),paid=sum(business.payments.filter(x=>x.customer===name),x=>x.amount);return sold-initial-paid}
+function renderAll(){renderDashboard();renderSales();renderPayments();renderBills();renderExpenses();renderDealers();renderReports();$('dealerOptions').innerHTML=business.dealers.map(d=>`<option value="${safe(d.name)}"></option>`).join('')}
+function renderDashboard(){const sales=sum(business.sales,saleTotal),received=sum(business.sales,saleReceived)+sum(business.payments,x=>x.amount),balance=sales-received,expenses=sum(business.bills,x=>x.amount)+sum(business.expenses,x=>x.amount);$('mSales').textContent=money(sales);$('mReceived').textContent=money(received);$('mBalance').textContent=money(balance);$('mExpenses').textContent=money(expenses);const rows=[...business.sales].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,5);$('recentSales').innerHTML=rows.length?`<div class="tablewrap"><table class="table"><thead><tr><th>Date</th><th>Customer</th><th>Type</th><th>Total</th></tr></thead><tbody>${rows.map(s=>`<tr><td>${safe(s.date)}</td><td>${safe(s.customer)}</td><td>${safe(s.type)}</td><td class="money">${money(saleTotal(s))}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">No sales recorded yet.</div>'}
+function table(headers,rows){return rows.length?`<table class="table"><thead><tr>${headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`:'<div class="empty">No records yet.</div>'}
+function delButton(kind,id){return userRole==='admin'?`<button class="btn danger small" onclick="deleteRecord('${kind}','${id}')">Delete</button>`:'<span class="tag">View only</span>'}
+async function deleteRecord(kind,id){if(userRole!=='admin'||!confirm('Delete this record? This cannot be undone.'))return;business[kind]=business[kind].filter(x=>x.id!==id);try{await saveCloud()}catch(e){alert(e.message)}}
+function renderSales(){const q=($('salesSearch')?.value||'').toLowerCase();const rows=[...business.sales].filter(s=>(s.customer||'').toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(s=>`<tr><td>${safe(s.date)}</td><td>${safe(s.customer)}</td><td>${safe(s.type)}</td><td>${s.qty}</td><td>${money(s.rate)}</td><td class="money">${money(saleTotal(s))}</td><td>${money(s.received)}</td><td>${money(saleTotal(s)-saleReceived(s))}</td><td>${delButton('sales',s.id)}</td></tr>`);$('salesTable').innerHTML=table(['Date','Customer','Type','Qty','Rate','Total','Received','Due','Action'],rows)}
+function renderPayments(){$('paymentsTable').innerHTML=table(['Date','Customer','Amount','Details','Action'],[...business.payments].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(p=>`<tr><td>${safe(p.date)}</td><td>${safe(p.customer)}</td><td>${money(p.amount)}</td><td>${safe(p.details)}</td><td>${delButton('payments',p.id)}</td></tr>`))}
+function renderBills(){$('billsTable').innerHTML=table(['Date','Month','Amount','Reference','Action'],[...business.bills].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(x=>`<tr><td>${safe(x.date)}</td><td>${safe(x.month)}</td><td>${money(x.amount)}</td><td>${safe(x.reference)}</td><td>${delButton('bills',x.id)}</td></tr>`))}
+function renderExpenses(){$('expensesTable').innerHTML=table(['Date','Category','Amount','Method','Note','Action'],[...business.expenses].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(x=>`<tr><td>${safe(x.date)}</td><td>${safe(x.category)}</td><td>${money(x.amount)}</td><td>${safe(x.method)}</td><td>${safe(x.note)}</td><td>${delButton('expenses',x.id)}</td></tr>`))}
+function renderDealers(){$('dealersTable').innerHTML=table(['Dealer','Phone','Balance','Action'],business.dealers.map(d=>`<tr><td>${safe(d.name)}</td><td>${safe(d.phone||'')}</td><td class="money">${money(customerBalance(d.name))}</td><td>${userRole==='admin'?`<button class="btn danger small" onclick="deleteDealer('${d.id}')">Delete</button>`:'<span class="tag">View only</span>'}</td></tr>`))}
+async function deleteDealer(id){if(userRole!=='admin'||!confirm('Remove this dealer from the list? Existing sales and payments will remain.'))return;business.dealers=business.dealers.filter(d=>d.id!==id);await saveCloud()}
+async function submitRecord(form,kind,data){if(userRole!=='admin')return alert('Viewer access is read-only.');business[kind].push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),...data});try{await saveCloud();form.reset();setDefaults()}catch(e){alert('Could not save: '+e.message)}}
+function addSale(e){e.preventDefault();const f=e.target;if(Number(f.qty.value)<=0||Number(f.rate.value)<0||Number(f.received.value||0)<0)return alert('Please enter valid amounts.');submitRecord(f,'sales',{date:f.date.value,customer:f.customer.value.trim(),type:f.type.value,qty:Number(f.qty.value),rate:Number(f.rate.value),received:Number(f.received.value||0),notes:f.notes.value.trim()})}
+function addPayment(e){e.preventDefault();const f=e.target;submitRecord(f,'payments',{date:f.date.value,customer:f.customer.value.trim(),amount:Number(f.amount.value),details:f.details.value.trim()})}
+function addBill(e){e.preventDefault();const f=e.target;submitRecord(f,'bills',{date:f.date.value,month:f.month.value,amount:Number(f.amount.value),reference:f.reference.value.trim()})}
+function addExpense(e){e.preventDefault();const f=e.target;submitRecord(f,'expenses',{date:f.date.value,category:f.category.value,amount:Number(f.amount.value),method:f.method.value,note:f.note.value.trim()})}
+function addDealer(e){e.preventDefault();const f=e.target,name=f.name.value.trim();if(business.dealers.some(d=>d.name.toLowerCase()===name.toLowerCase()))return alert('This dealer already exists.');submitRecord(f,'dealers',{name,phone:f.phone.value.trim()})}
+function renderReports(){if(!$('reportContent'))return;const mode=$('reportPeriod').value,now=today(),prefix=mode==='month'?now.slice(0,7):mode==='year'?now.slice(0,4):'';const filter=a=>a.filter(x=>!prefix||(x.date||'').startsWith(prefix));const sales=filter(business.sales),payments=filter(business.payments),bills=filter(business.bills),expenses=filter(business.expenses);const st=sum(sales,saleTotal),sr=sum(sales,saleReceived)+sum(payments,x=>x.amount),ex=sum(bills,x=>x.amount)+sum(expenses,x=>x.amount);$('reportContent').innerHTML=`<div class="cards"><div class="metric"><div class="k">SALES</div><div class="v">${money(st)}</div></div><div class="metric"><div class="k">RECEIVED IN PERIOD</div><div class="v">${money(sr)}</div></div><div class="metric"><div class="k">ELECTRICITY</div><div class="v">${money(sum(bills,x=>x.amount))}</div></div><div class="metric"><div class="k">OTHER EXPENSES</div><div class="v">${money(sum(expenses,x=>x.amount))}</div></div></div><div class="notice">Net cash movement estimate: <b>${money(sr-ex)}</b>. Outstanding balance is based on all-time sales less all-time receipts: <b>${money(sum(business.sales,saleTotal)-sum(business.sales,saleReceived)-sum(business.payments,x=>x.amount))}</b>.</div>`}
+function downloadBackup(){const blob=new Blob([JSON.stringify({version:2,exportedAt:new Date().toISOString(),...cleanData(business)},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='lal-ice-kashmore-v2-backup-'+today()+'.json';a.click();URL.revokeObjectURL(a.href)}
+function exportCSV(){const rows=[['Date','Customer','Type','Quantity','Rate','Total','Received','Due'],...business.sales.map(s=>[s.date,s.customer,s.type,s.qty,s.rate,saleTotal(s),s.received,saleTotal(s)-saleReceived(s)])];const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='lal-ice-kashmore-sales-'+today()+'.csv';a.click();URL.revokeObjectURL(a.href)}
+async function restoreBackup(){if(userRole!=='admin')return alert('Admin only.');const file=$('restoreFile').files[0];if(!file)return alert('Choose a JSON backup file first.');if(!confirm('This will REPLACE all current V2 records. Continue?'))return;try{const d=JSON.parse(await file.text());if(!d||!Array.isArray(d.sales)||!Array.isArray(d.payments)||!Array.isArray(d.bills)||!Array.isArray(d.dealers)||!Array.isArray(d.expenses))throw new Error('Backup file structure is not valid.');business=cleanData(d);await saveCloud();alert('Backup restored successfully.')}catch(e){alert('Restore failed: '+e.message)}}
+document.addEventListener('DOMContentLoaded',()=>{setDefaults();$('email').addEventListener('keydown',e=>{if(e.key==='Enter')loginUser()});$('password').addEventListener('keydown',e=>{if(e.key==='Enter')loginUser()})});
+</script>
+</body>
+</html>
